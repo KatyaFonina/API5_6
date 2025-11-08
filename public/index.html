@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>кт 6</title>
+    <style>
+        body {
+            background-color: rgba(255, 223, 254, 0.922);
+        }
+
+        h3,
+        h2,
+        p,
+        small {
+            color: black;
+        }
+
+        div {
+            border: 1px solid #57025d;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: rgb(252, 205, 217);
+        }
+
+        button {
+            width: auto;
+            height: auto;
+            background-color: rgb(154, 67, 119);
+            color: aliceblue;
+            border-radius: 5px;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="app">
+        <h3> 📊 ДАННЫЕ ИЗ FAKE API </h3>
+        <button onclick="loadUser()">Загрузить пользователей</button>
+        <button onclick="loadPosts()">Загрузить посты</button>
+        <button onclick="loadProducts()">Загрузить продукты</button>
+        <div id="output"></div>
+
+    </div>
+    <br>
+
+    <div id="web-socket">
+        <h3>💬 РЕАЛЬНОЕ ВРЕМЯ ЧАТ</h3>
+        <div id="messages"></div>
+        <input type="text" id="input">
+        <button id="send">Отправить</button>
+
+        <div>
+            <h3>Онлайн:</h3>
+            <ul id="users-list"></ul>
+        </div>
+
+    </div>
+    <br>
+
+    <div id="news">
+        <h3>НОВОСТИ каждые 5 сек</h3>
+        <div id="new-messages"></div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="index1.js" async></script>
+    <script src="index2.js" async></script>
+    <script src="index3.js" async>
+        
+    </script>
+
+</body>
+
+</html>
